@@ -20,10 +20,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Bill Gates: Who Gets the Benefits of AI?</title>
+      <description>Bill Gates: Who Gets the Benefits of AI? — auto-generated daily AI brief.</description>
+      <itunes:summary>Bill Gates: Who Gets the Benefits of AI?</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 -0600</pubDate>
+      <enclosure url="https://files.catbox.moe/0j2ky4.mp3" length="13348388" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-29_gates-turbulent-ai-era.mp3</guid>
+      <itunes:duration>00:13:54</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Brief It Like a Chief of Staff</title>
       <description>Brief It Like a Chief of Staff — auto-generated daily AI brief.</description>
       <itunes:summary>Brief It Like a Chief of Staff</itunes:summary>
-      <pubDate>Sat, 19 Sep 2026 07:00:00 -0600</pubDate>
+      <pubDate>Sat, 19 Sep 2026 07:01:00 -0600</pubDate>
       <enclosure url="https://files.catbox.moe/zsrntm.mp3" length="5667208" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-09-19_brief-it-like-a-chief-of-staff.mp3</guid>
       <itunes:duration>00:05:54</itunes:duration>
