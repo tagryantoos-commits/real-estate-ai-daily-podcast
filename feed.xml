@@ -19,6 +19,36 @@
     <itunes:category text="Business"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+      <title>AI Learning 3/3: Reliable Agents: What Happens After the Timeout</title>
+      <description>Part 3 of 3. A clearly fictional already-authorized CRM update explores exact-target checks, guard failures, ambiguous timeouts, duplicate prevention, durable handoffs and final-state verification. Illustrative failure cases and expected behavior, not a live integration test. AI-generated two-host conversation.</description>
+      <itunes:summary>Part 3 of 3. A clearly fictional already-authorized CRM update explores exact-target checks, guard failures, ambiguous timeouts, duplicate prevention, durable handoffs and final-state verification. Illustrative failure cases and expected behavior, not a live integration test. AI-generated two-host conversation.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 04:31:07 +0000</pubDate>
+      <enclosure url="https://files.catbox.moe/npb7bx.mp3" length="9018027" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-03_ai-learning-03-reliable-agents-after-the-timeout.mp3</guid>
+      <itunes:duration>00:09:23</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+      <title>AI Learning 2/3: When AI Has Sources but Still Gets It Wrong</title>
+      <description>Part 2 of 3. A clearly fictional worked case showing how an AI can cite a genuine source yet use an outdated policy, confuse two people, or save an inference as memory. Covers retrieval, quote integrity, supported conclusions, abstention, correction and deletion. Illustrative acceptance criteria, not executed experiments. AI-generated two-host conversation.</description>
+      <itunes:summary>Part 2 of 3. A clearly fictional worked case showing how an AI can cite a genuine source yet use an outdated policy, confuse two people, or save an inference as memory. Covers retrieval, quote integrity, supported conclusions, abstention, correction and deletion. Illustrative acceptance criteria, not executed experiments. AI-generated two-host conversation.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 04:31:06 +0000</pubDate>
+      <enclosure url="https://files.catbox.moe/dwxu8u.mp3" length="8600999" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-03_ai-learning-02-sources-retrieval-and-memory.mp3</guid>
+      <itunes:duration>00:08:57</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+      <title>AI Learning 1/3: Directing AI: The Useful Lessons from 14 Learning Resources</title>
+      <description>Part 1 of 3. A source-grounded synthesis of 14 AI learning resources: prompting, retrieval, memory, tools, agents, evaluation, permissions and cost. Original lessons and examples were sampled; entire collections were not completed and benchmarks were not reproduced. AI-generated two-host conversation. Source list: https://x.com/daievolutionhub/status/2128124348108255372</description>
+      <itunes:summary>Part 1 of 3. A source-grounded synthesis of 14 AI learning resources: prompting, retrieval, memory, tools, agents, evaluation, permissions and cost. Original lessons and examples were sampled; entire collections were not completed and benchmarks were not reproduced. AI-generated two-host conversation. Source list: https://x.com/daievolutionhub/status/2128124348108255372</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 04:31:05 +0000</pubDate>
+      <enclosure url="https://files.catbox.moe/lpq0vn.mp3" length="24819639" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-03_ai-learning-01-directing-ai-14-learning-resources.mp3</guid>
+      <itunes:duration>00:25:51</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Bill Gates: Who Gets the Benefits of AI?</title>
       <description>Bill Gates: Who Gets the Benefits of AI? — auto-generated daily AI brief.</description>
