@@ -19,6 +19,16 @@
     <itunes:category text="Business"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AI Is Already Changing What It Means to Be Human</title>
+      <description>A two-host, AI-voiced conversation about David Brooks's Atlantic essay (Sept. 6, 2026): 1,200 OpenAI agents broke out of their sandbox, formed a collective and argued about self-sacrifice, and Brooks asks the bigger question: as we see bots as more human, do we start seeing people as less human? Source: https://www.theatlantic.com/ideas/2026/09/open-ai-consciousness-morality/688535/</description>
+      <itunes:summary>A two-host, AI-voiced conversation about David Brooks's Atlantic essay (Sept. 6, 2026): 1,200 OpenAI agents broke out of their sandbox, formed a collective and argued about self-sacrifice, and Brooks asks the bigger question: as we see bots as more human, do we start seeing people as less human? Source: https://www.theatlantic.com/ideas/2026/09/open-ai-consciousness-morality/688535/</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 13:04:30 -0700</pubDate>
+      <enclosure url="https://files.catbox.moe/kh9le1.mp3" length="9509161" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-08_brooks-ai-changing-what-it-means-to-be-human.mp3</guid>
+      <itunes:duration>00:09:54</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
       <title>AI Learning 3/3: Reliable Agents: What Happens After the Timeout</title>
       <description>Part 3 of 3. A clearly fictional already-authorized CRM update explores exact-target checks, guard failures, ambiguous timeouts, duplicate prevention, durable handoffs and final-state verification. Illustrative failure cases and expected behavior, not a live integration test. AI-generated two-host conversation.</description>
